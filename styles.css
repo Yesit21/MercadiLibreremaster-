@@ -1,0 +1,111 @@
+:root{
+    --color-amarillo:#ffe600;
+    --color-azul:#3483fa;
+    --color-verde:#00a650;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+.anuncio{
+    background:#ffe600;
+    padding:10px;
+    text-align:center;
+    font-size:14px;
+}
+
+.encabezado{
+    background:#ffe600;
+    padding:10px 0;
+}
+
+.encabezado-inner{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:24px;
+}
+
+.buscador{
+    display:flex;
+    gap:10px;
+}
+
+.buscador input{
+    padding:8px;
+    width:400px;
+}
+
+.buscador button{
+    background:#3483fa;
+    color:white;
+    border:none;
+    padding:8px 15px;
+}
+
+.nav{
+    background:white;
+    border-bottom:1px solid #ddd;
+}
+
+.nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+    padding:10px;
+}
+
+.nav li{
+    cursor:pointer;
+}
+
+
+.carrusel{
+    display:flex;
+    gap:20px;
+    padding:20px;
+    background:#eee;
+    justify-content:center;
+}
+
+.slide{
+    background:white;
+    padding:40px;
+    border:1px solid #ddd;
+}
+
+.categorias{
+    padding:20px;
+}
+
+.grilla-categorias{
+    display:flex;
+    gap:20px;
+}
+
+.categoria{
+    background:white;
+    padding:20px;
+    border:1px solid #ddd;
+}
+
+.footer{
+    background:#f5f5f5;
+    padding:40px;
+    display:flex;
+    justify-content:space-around;
+}
